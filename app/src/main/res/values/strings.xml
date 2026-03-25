@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Memory Helper</string>
+    <string name="call_family">Call Family</string>
+    <string name="reminders">Reminders</string>
+    <string name="who_am_i">Who am I</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_hint">Type reminder (e.g., Take medicine)</string>
+    <string name="enter_reminder_text">Please type a reminder first.</string>
+    <string name="reminder_set_success">Reminder is set.</string>
+    <string name="reminder_notification_title">Reminder</string>
+    <string name="default_reminder_text">It is time for your reminder.</string>
+    <string name="reminder_channel_name">Reminder Alerts</string>
+    <string name="reminder_channel_description">Reminder notifications for daily tasks</string>
+    <string name="notification_permission_denied">Notifications are disabled. Reminders may not appear.</string>
+
+    <string name="contact_1_name">Daughter - Anya</string>
+    <string name="contact_2_name">Son - Ravi</string>
+    <string name="contact_3_name">Sister - Meera</string>
+    <string name="contact_photo">Family contact photo</string>
+
+    <string name="user_name">Trisha</string>
+    <string name="user_message">You are Trisha. You are safe. This is your phone.</string>
+    <string name="user_photo">User photo</string>
+</resources>

@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\drawable_bg_contact_card.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\drawable\\bg_contact_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\layout_activity_call_family.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\layout\\activity_call_family.xml"
+    },
+    {
+        "merged": "com.example.dementiacareapp-debug-4:/layout_item_contact.xml.flat",
+        "source": "com.example.dementiacareapp-main-6:/layout/item_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\layout_item_contact.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\layout\\item_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\layout_activity_who_am_i.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\layout\\activity_who_am_i.xml"
+    },
+    {
+        "merged": "com.example.dementiacareapp-debug-4:/layout_activity_who_am_i.xml.flat",
+        "source": "com.example.dementiacareapp-main-6:/layout/activity_who_am_i.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\layout_activity_reminders.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\layout\\activity_reminders.xml"
+    },
+    {
+        "merged": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-debug-4:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\jayam\\.gradle\\daemon\\9.0.0\\com.example.dementiacareapp-main-6:\\drawable\\bg_input.xml"
+    }
+]
